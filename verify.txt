@@ -1,0 +1,3 @@
+# OpenClaw MCP Test
+
+This repository verifies GitHub MCP connectivity via OpenClaw.
